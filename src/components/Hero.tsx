@@ -26,7 +26,7 @@ const Hero = () => {
               <Button size="lg" variant="outline" onClick={() => scrollToSection('#contact')} className="border-border hover:bg-secondary font-medium px-8">Contact Me</Button>
             </div>
             <div className="flex gap-4 justify-center lg:justify-start">
-              <a href="mailto:baadshahibu143@gmail.com" className="p-3 rounded-full bg-secondary hover:bg-muted" aria-label="Email"><Mail size={20} /></a>
+              <a href="mailto:mibrahim2522k@gmail.com" className="p-3 rounded-full bg-secondary hover:bg-muted" aria-label="Email"><Mail size={20} /></a>
               <a href={linkedin} target="_blank" rel="noopener noreferrer" className="p-3 rounded-full bg-secondary hover:bg-muted" aria-label="LinkedIn"><Linkedin size={20} /></a>
             </div>
           </div>
